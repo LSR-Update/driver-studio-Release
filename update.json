@@ -1,42 +1,39 @@
 {
   "schema": 1,
   "app": "driver-studio",
-  "version": "2.1.12-beta.1",
-  "release_date": "2026-12-07",
+  "version": "2.1.12-beta.2",
+  "release_date": "2026-12-22",
   "channel": "stable",
   "changelog": {
     "added": [
-      "新增在线升级体系：自动检查更新、后台预下载，支持内网 SMB / Gitee / GitHub 多渠道，失败时有手动下载出口",
-      "运行库 DLL 自包含：安装与运行不再依赖系统已安装的 VC 运行库版本（干净机直接可用）"
+      "参数警告新增 PnE8D（当前零相位位置）：该参数为磁极检出结果值，误改会导致换相异常与失控风险"
     ],
-    "changed": [
-      "安装包改为内置全部所需运行库 DLL，不再捆绑 VC 运行库安装器"
+    "changed": [],
+    "fixed": [
+      "修正 PnE0D（系统开关 3）的参数警告原因描述"
     ],
-    "fixed": [],
-    "removed": [
-      "移除旧版在线升级模块（NetworkUpgradeManager）"
-    ]
+    "removed": []
   },
   "packages": [
     {
-      "name": "DriverStudio-2.1.12-beta.1-win64.exe",
+      "name": "DriverStudio-2.1.12-beta.2-win64.exe",
       "kind": "installer",
       "os": "win-x64",
-      "size": 39664162,
-      "sha256": "af198fb31446ed98a4fe9517494a5fad6e4402a7befa237467c4d94468c07672",
+      "size": 39664252,
+      "sha256": "6c4852af00dc8ce56ea23843c6b1dbf5e65edcaf5ef1ab52555c753475a6c843",
       "urls": [
-        "https://github.com/LSR-Update/driver-studio-Release/releases/download/v2.1.12-beta.1/DriverStudio-2.1.12-beta.1-win64.exe"
+        "https://github.com/LSR-Update/driver-studio-Release/releases/download/v2.1.12-beta.2/DriverStudio-2.1.12-beta.2-win64.exe"
       ],
       "manual": "https://zcnrg1e5hv0a.feishu.cn/wiki/UA4gwka31itGkmkLy9Lcze3Wnke"
     },
     {
-      "name": "DriverStudio_v2.1.12-beta.1.zip",
+      "name": "DriverStudio_v2.1.12-beta.2.zip",
       "kind": "portable",
       "os": "win-x64",
-      "size": 50632506,
-      "sha256": "da8b02f86e20e7250d5622f1473653bf45b7a7bb4301475d85fcd947f3018dce",
+      "size": 50632201,
+      "sha256": "2a94e1c867eb06b1df3e494a996d737fa6af46a38a123d56908939672fc48eb7",
       "urls": [
-        "https://github.com/LSR-Update/driver-studio-Release/releases/download/v2.1.12-beta.1/DriverStudio_v2.1.12-beta.1.zip"
+        "https://github.com/LSR-Update/driver-studio-Release/releases/download/v2.1.12-beta.2/DriverStudio_v2.1.12-beta.2.zip"
       ],
       "manual": "https://zcnrg1e5hv0a.feishu.cn/wiki/UA4gwka31itGkmkLy9Lcze3Wnke"
     }
@@ -44,8 +41,8 @@
   "intranet": {
     "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\DriverStudio",
     "packages": [
-      "DriverStudio-2.1.12-beta.1-win64.exe",
-      "DriverStudio_v2.1.12-beta.1.zip"
+      "DriverStudio-2.1.12-beta.2-win64.exe",
+      "DriverStudio_v2.1.12-beta.2.zip"
     ]
   }
 }
